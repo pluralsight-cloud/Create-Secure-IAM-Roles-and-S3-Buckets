@@ -1,0 +1,21 @@
+Meeting Summary – Q3 Planning Session  
+Date: September 2  
+Attendees: Sarah Johnson (Product Manager), David Lee (Engineering Lead), Priya Patel (Marketing Director), Jason Kim (Sales Manager)
+
+Agenda:
+- Review Q2 performance
+- Discuss Q3 goals and strategy
+- Assign key responsibilities
+
+Discussion Highlights:
+Sarah opened the meeting by reviewing Q2 metrics. Revenue grew by 12%, primarily driven by the new onboarding flow launched in May. David noted that engineering velocity improved by 18% following the adoption of Agile sprint cycles.
+
+For Q3, the team aims to increase user engagement by 20%. Priya proposed a targeted email campaign to re-engage dormant users, and Jason committed to improving the sales conversion rate by optimizing the demo process.
+
+Action Items:
+- Sarah will coordinate with design on the mobile UI update (due Sept 15).
+- David’s team will begin backend optimization in the second week of September.
+- Priya to launch the re-engagement campaign by September 25.
+- Jason will finalize the new sales script by September 10.
+
+Next Meeting: October 1
